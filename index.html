@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stick Empire RTS</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="game-canvas"></canvas>
+
+        <!-- HUD -->
+        <div id="hud">
+            <!-- Top Bar -->
+            <div id="top-bar">
+                <div class="resource">
+                    <span class="icon">💰</span>
+                    <span id="gold-display">500</span>
+                </div>
+                <div class="resource">
+                    <span class="icon">⚡</span>
+                    <span id="mana-display">0</span>
+                </div>
+                <div class="resource">
+                    <span class="icon">👥</span>
+                    <span id="population-display">0/20</span>
+                </div>
+                <div id="menu-btn">☰</div>
+            </div>
+
+            <!-- Bottom Bar -->
+            <div id="bottom-bar">
+                <!-- Minimap -->
+                <div id="hud-minimap"></div>
+
+                <!-- Selection Info -->
+                <div id="selection-info">
+                    <div id="selected-portrait">?</div>
+                    <div id="selected-details">
+                        <div id="selected-name">No Selection</div>
+                        <div id="selected-health">
+                            <div class="health-bar-bg">
+                                <div class="health-bar-fill" style="width: 0%"></div>
+                            </div>
+                        </div>
+                        <div id="selected-stats"></div>
+                    </div>
+                </div>
+
+                <!-- Command Card (Middle) -->
+                 <div id="command-card">
+                     <!-- Buttons injected by JS -->
+                 </div>
+
+                <!-- Action Panel (Train Units) -->
+                <div id="action-panel">
+                    <div class="action-row">
+                        <button class="action-btn" id="train-miner" title="Train Miner (150g)">
+                            <span class="icon">⛏️</span>
+                            <span class="cost">150</span>
+                        </button>
+                        <button class="action-btn" id="train-swordsman" title="Train Swordsman (125g)">
+                            <span class="icon">⚔️</span>
+                            <span class="cost">125</span>
+                        </button>
+                        <button class="action-btn" id="train-archer" title="Train Archer (300g)">
+                            <span class="icon">🏹</span>
+                            <span class="cost">300</span>
+                        </button>
+                    </div>
+                    <div class="action-row">
+                        <button class="action-btn" id="train-spearton" title="Train Spearton (500g)">
+                            <span class="icon">🛡️</span>
+                            <span class="cost">500</span>
+                        </button>
+                        <button class="action-btn" id="train-magikill" title="Train Magikill (1200g)">
+                            <span class="icon">🧙‍♂️</span>
+                            <span class="cost">1200</span>
+                        </button>
+                        <button class="action-btn special" id="btn-garrison" title="Garrison Units">
+                            <span class="icon">🏰</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Message Container -->
+        <div id="message-container"></div>
+    </div>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
